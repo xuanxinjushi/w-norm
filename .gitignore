@@ -1,0 +1,6 @@
+__pycache__/
+exp/data/MORTGAGE30US.csv
+exp/w_norm_empirical.pdf
+exp/w_norm_empirical.png
+exp/w_norm_empirical_windows.csv
+exp/mbs/out/
