@@ -1,7 +1,16 @@
-# The W-Norm: code and data
+# The W-Norm: paper, code and data
 
-Companion code for *The W-Norm: A Causal Peak-Memory Norm with a Sharp
-Admissibility Boundary* by Fuheng Wu.
+**The W-Norm: A Causal Peak-Memory Norm with a Sharp Admissibility Boundary**
+<br>Fuheng Wu, 28 December 2026. Preprint, not peer reviewed.
+
+**[Read the paper (PDF, 13 pages)](W_Norm_Preprint.pdf)**
+
+The W-Norm measures a sequence of errors or losses so that their order counts:
+an entry costs more when it follows soon after a large one. The paper finds the
+exact range of the coupling parameter for which this is a norm, with proofs. It
+also reports two tests on financial data: the norm did not improve on standard
+volatility forecasts for the mortgage-Treasury spread, and a preliminary hedging
+test on three Fannie Mae loan pools found no significant gain over least squares.
 
 For a sequence $x$ with running memory $m_t=\max(|x_t|,\,q\,m_{t-1})$, $m_0=0$,
 
@@ -30,3 +39,15 @@ see [exp/mbs/README.md](exp/mbs/README.md).
   Survey. Downloaded by `exp/get_data.py`, not included here.
 - **Loans:** Fannie Mae Single-Family Loan Performance Data. Not included;
   Fannie Mae's terms of use apply.
+
+## Cite
+
+```bibtex
+@misc{wu2026wnorm,
+  author = {Fuheng Wu},
+  title  = {The {W-Norm}: A Causal Peak-Memory Norm with a Sharp Admissibility Boundary},
+  year   = {2026},
+  note   = {Preprint, version 1.0},
+  url    = {https://github.com/xuanxinjushi/w-norm}
+}
+```
